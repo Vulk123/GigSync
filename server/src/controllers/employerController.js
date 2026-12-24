@@ -82,7 +82,7 @@ async function dashboard(req, res) {
       shiftSlots: capacity,
       shiftSlotsFilled: filled,
     },
-    jobs: jobs.slice(0, 8).map((j) => ({
+    jobs: jobs.map((j) => ({
       id: String(j._id),
       title: j.title,
       status: j.status,
